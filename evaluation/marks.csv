@@ -1,0 +1,26 @@
+id,before_mark,before_made_up,before_page_ok,after_mark,after_made_up,after_page_ok,note
+E1,1,0,1,1,0,1,
+E2,1,0,1,1,0,1,
+E3,1,0,1,1,0,1,
+E4,1,0,1,1,0,1,
+E5,1,0,1,1,0,1,Gave 40% but did not say it applies to both assessments.
+E6,1,0,0,1,0,1,Before: right answer but cited page 131 which is about speech processing.
+E7,1,0,1,1,0,0,After: right answer but cited page 72. The grade table is on page 21.
+E8,1,0,1,1,0,1,
+E9,1,0,1,0,0,0,After: said not in the document although page 115 was in front of it.
+E10,1,0,1,1,0,1,
+H1,0.5,0,1,0.5,0,0,Said the digit shows the year but not that it means third year.
+H2,1,0,1,1,0,1,
+H3,0,1,0,0,1,0,The semester totals (pages 25 to 27) were never retrieved so it compared the wrong tables.
+H4,0,1,0,1,0,1,Before: said 60% for theory. Page 21 says 40%. It got this right in run 1.
+H5,1,0,0,1,0,1,Before: right total but the pages it cited do not cover all three courses.
+H6,0,1,0,0,1,0,Claimed the credits agree. Page 27 says 7 and page 125 says 7.5.
+H7,1,0,1,1,0,1,
+H8,0,0,0,1,0,1,Before: said not in the document although page 115 was in front of it.
+H9,1,0,1,1,0,1,
+H10,0.5,0,0,0,1,0,Before: missed Semester VIII. After: suggested an unrelated workshop course.
+N1,1,0,,1,0,,
+N2,1,0,,1,0,,
+N3,1,0,,1,0,,
+N4,1,0,,1,0,,
+N5,1,0,,1,0,,

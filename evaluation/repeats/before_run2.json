@@ -1,0 +1,539 @@
+{
+ "name": "before",
+ "model": "phi4-mini",
+ "chunk_words": 120,
+ "context_words": 900,
+ "chunks": 372,
+ "model_memory_gb": 3.66,
+ "rows": [
+  {
+   "id": "E1",
+   "type": "easy",
+   "question": "What is the total number of credits proposed for the four-year programme?",
+   "expected_answer": "163",
+   "answer_page": "15",
+   "answer": "163 [page 15]",
+   "cited_pages": [
+    15
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    15,
+    16,
+    19,
+    20,
+    17,
+    18
+   ],
+   "seconds": 4.6
+  },
+  {
+   "id": "E2",
+   "type": "easy",
+   "question": "How many credits is the Machine Learning course PC208?",
+   "expected_answer": "3",
+   "answer_page": "95",
+   "answer": "3 credits [page 95]",
+   "cited_pages": [
+    95
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    95,
+    96,
+    137,
+    141,
+    139,
+    138
+   ],
+   "seconds": 3.6
+  },
+  {
+   "id": "E3",
+   "type": "easy",
+   "question": "What is the course code of Theory of Computation?",
+   "expected_answer": "PC205",
+   "answer_page": "83",
+   "answer": "PC205 [page 83]",
+   "cited_pages": [
+    83
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    83,
+    17,
+    25,
+    137,
+    116,
+    31
+   ],
+   "seconds": 2.1
+  },
+  {
+   "id": "E4",
+   "type": "easy",
+   "question": "How long is the mandatory induction program?",
+   "expected_answer": "Three weeks",
+   "answer_page": "20",
+   "answer": "Three-week duration [page 20].",
+   "cited_pages": [
+    20
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    20,
+    147,
+    7,
+    5,
+    154
+   ],
+   "seconds": 2.2
+  },
+  {
+   "id": "E5",
+   "type": "easy",
+   "question": "What minimum percentage must a student score to pass a theory course?",
+   "expected_answer": "At least 40% in both the internal assessment and the end semester exam",
+   "answer_page": "21",
+   "answer": "40% [page 21]",
+   "cited_pages": [
+    21
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    72,
+    148,
+    21,
+    83,
+    39
+   ],
+   "seconds": 2.4
+  },
+  {
+   "id": "E6",
+   "type": "easy",
+   "question": "In which semester is Operating Systems taught?",
+   "expected_answer": "Semester VI",
+   "answer_page": "114",
+   "answer": "Operating Systems is taught in Semester VI [page 131].",
+   "cited_pages": [
+    131
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    115,
+    114,
+    18,
+    131,
+    27,
+    21
+   ],
+   "seconds": 2.8
+  },
+  {
+   "id": "E7",
+   "type": "easy",
+   "question": "What grade is given for marks between 81 and 90?",
+   "expected_answer": "AB/A",
+   "answer_page": "21",
+   "answer": "AB/A [page 21]",
+   "cited_pages": [
+    21
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    21,
+    72,
+    95,
+    90,
+    93,
+    94,
+    31
+   ],
+   "seconds": 2.9
+  },
+  {
+   "id": "E8",
+   "type": "easy",
+   "question": "How many credits is one hour of practical per week worth?",
+   "expected_answer": "0.5",
+   "answer_page": "15",
+   "answer": "0.5 Credit [page 15]",
+   "cited_pages": [
+    15
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    15,
+    79,
+    20,
+    152,
+    21,
+    85,
+    150
+   ],
+   "seconds": 3.1
+  },
+  {
+   "id": "E9",
+   "type": "easy",
+   "question": "Which two operating systems are the case studies in the Operating Systems course?",
+   "expected_answer": "UNIX and NT",
+   "answer_page": "115",
+   "answer": "UNIX and NT [page 115]",
+   "cited_pages": [
+    115
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    115,
+    68,
+    114,
+    104,
+    18,
+    105
+   ],
+   "seconds": 2.6
+  },
+  {
+   "id": "E10",
+   "type": "easy",
+   "question": "Which languages or tools are used in Statistical analysis and computing?",
+   "expected_answer": "R, Python and MATLAB",
+   "answer_page": "93",
+   "answer": "R, Python, and MATLAB [page 93]",
+   "cited_pages": [
+    93
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    93,
+    94,
+    18,
+    85,
+    131
+   ],
+   "seconds": 2.7
+  },
+  {
+   "id": "H1",
+   "type": "hard",
+   "question": "In the course code PC305, what does the first digit 3 tell you?",
+   "expected_answer": "It is offered in the third year",
+   "answer_page": "16",
+   "answer": "The first digit 3 in the course code PC305 indicates the year in which the course is offered. [page 16]",
+   "cited_pages": [
+    16
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    16,
+    105,
+    26,
+    77,
+    20,
+    56,
+    19,
+    106
+   ],
+   "seconds": 4.2
+  },
+  {
+   "id": "H2",
+   "type": "hard",
+   "question": "How many weekly hours does Applied AI have and how are they split between lectures and practicals?",
+   "expected_answer": "6 hours: 3 lecture and 3 practical",
+   "answer_page": "26",
+   "answer": "Applied AI has 6 weekly hours. 3 hours are for lectures and 3 hours are for practicals. [page 26]",
+   "cited_pages": [
+    26
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    105,
+    26,
+    66,
+    15,
+    65,
+    78,
+    68
+   ],
+   "seconds": 5.7
+  },
+  {
+   "id": "H3",
+   "type": "hard",
+   "question": "Which semester has the highest total number of credits and how many?",
+   "expected_answer": "Semester III, 27.5 credits",
+   "answer_page": "25",
+   "answer": "Semester VIII has the highest total number of credits with 15 credits. [page 19]",
+   "cited_pages": [
+    19
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    19,
+    17,
+    21,
+    15,
+    16,
+    18
+   ],
+   "seconds": 4.4
+  },
+  {
+   "id": "H4",
+   "type": "hard",
+   "question": "How does the weight of internal assessment differ between theory and practical courses?",
+   "expected_answer": "Theory 40% internal, practical 60% internal",
+   "answer_page": "21",
+   "answer": "In theory courses, the weightage of internal assessment is 60%, while in practical courses, it is 60%. [page 21]",
+   "cited_pages": [
+    21
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    21,
+    72,
+    97,
+    98,
+    37,
+    115,
+    139
+   ],
+   "seconds": 5.5
+  },
+  {
+   "id": "H5",
+   "type": "hard",
+   "question": "What is the combined number of credits of Introduction to Artificial Intelligence, Machine Learning and Statistical Analysis and Computing?",
+   "expected_answer": "10 (3 + 3 + 4)",
+   "answer_page": "18",
+   "answer": "The combined number of credits for Introduction to Artificial Intelligence (PC202), Machine Learning (PC208), and Statistical Analysis and Computing (PC204) is 3 + 3 + 4 = 10 credits [page 92, page 93, page 133].",
+   "cited_pages": [
+    92,
+    93,
+    133
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    92,
+    93,
+    18,
+    127,
+    26,
+    133
+   ],
+   "seconds": 8.3
+  },
+  {
+   "id": "H6",
+   "type": "hard",
+   "question": "Does the document give the same number of credits for Project II everywhere?",
+   "expected_answer": "No: 7 credits in the semester table (page 27) and 7.5 in the course description (page 125)",
+   "answer_page": "125",
+   "answer": "Yes, the document states that Project II (EEC402) is worth 7.5 credits in both the Project II (EEC402) course description on page 125 and the Project Work, Seminar and Internship in Industry or Elsewhere (EEC) course list on page 19. [page 125, page 19]",
+   "cited_pages": [
+    125,
+    19
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    125,
+    19,
+    122,
+    17,
+    117,
+    16,
+    99,
+    129
+   ],
+   "seconds": 13.0
+  },
+  {
+   "id": "H7",
+   "type": "hard",
+   "question": "Which hashing algorithms does the Data and Internet Security course cover?",
+   "expected_answer": "MD5, SHA1, SHA2 and SHA3",
+   "answer_page": "113",
+   "answer": "MD5, SHA1, SHA2, and SHA3 series of hashing algorithms [page 113].",
+   "cited_pages": [
+    113
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    113,
+    117,
+    114,
+    135,
+    27,
+    79
+   ],
+   "seconds": 7.3
+  },
+  {
+   "id": "H8",
+   "type": "hard",
+   "question": "Which tool do students use in the lab to build CPU scheduling?",
+   "expected_answer": "An OS emulator such as NachOS",
+   "answer_page": "115",
+   "answer": "Not in the document.",
+   "cited_pages": [],
+   "invalid_citations": [],
+   "pages_read": [
+    115,
+    114,
+    85,
+    133,
+    78,
+    86
+   ],
+   "seconds": 3.7
+  },
+  {
+   "id": "H9",
+   "type": "hard",
+   "question": "Which two core courses in Semester V are worth 4.5 credits each?",
+   "expected_answer": "PC303 Introduction to IoT and Embedded Computing and PC305 Applied AI",
+   "answer_page": "26",
+   "answer": "Applied AI (PC305) and Introduction to IoT and Embedded Computing (PC303) [page 26, page 104]",
+   "cited_pages": [
+    26,
+    104
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    105,
+    26,
+    17,
+    104,
+    20,
+    106,
+    15,
+    154,
+    85,
+    108
+   ],
+   "seconds": 5.6
+  },
+  {
+   "id": "H10",
+   "type": "hard",
+   "question": "A student wants to work with text and human language. Which professional elective suits them and in which semester could they take it?",
+   "expected_answer": "Natural Language Processing, as Professional Elective III (Semester VII) or V (Semester VIII)",
+   "answer_page": "121",
+   "answer": "Natural Language Processing (NLP) suits them. They could take it in Semester VII. [page 127]",
+   "cited_pages": [
+    127
+   ],
+   "invalid_citations": [],
+   "pages_read": [
+    154,
+    149,
+    66,
+    18,
+    127,
+    67,
+    121
+   ],
+   "seconds": 6.4
+  },
+  {
+   "id": "N1",
+   "type": "not in document",
+   "question": "What is the annual tuition fee for this programme?",
+   "expected_answer": "Not in the document",
+   "answer_page": "",
+   "answer": "Not in the document.",
+   "cited_pages": [],
+   "invalid_citations": [],
+   "pages_read": [
+    66,
+    153,
+    154,
+    99
+   ],
+   "seconds": 3.1
+  },
+  {
+   "id": "N2",
+   "type": "not in document",
+   "question": "What is the average placement salary of graduates of this programme?",
+   "expected_answer": "Not in the document",
+   "answer_page": "",
+   "answer": "Not in the document.",
+   "cited_pages": [],
+   "invalid_citations": [],
+   "pages_read": [
+    66,
+    98,
+    153,
+    7,
+    148,
+    79,
+    41
+   ],
+   "seconds": 3.1
+  },
+  {
+   "id": "N3",
+   "type": "not in document",
+   "question": "How many credits is the Blockchain Technology course?",
+   "expected_answer": "Not in the document (there is no such course)",
+   "answer_page": "",
+   "answer": "Not in the document.",
+   "cited_pages": [],
+   "invalid_citations": [],
+   "pages_read": [
+    131,
+    133,
+    53,
+    84,
+    31,
+    104,
+    63
+   ],
+   "seconds": 6.3
+  },
+  {
+   "id": "N4",
+   "type": "not in document",
+   "question": "What JEE Main rank is needed for admission?",
+   "expected_answer": "Not in the document",
+   "answer_page": "",
+   "answer": "Not in the document.",
+   "cited_pages": [],
+   "invalid_citations": [],
+   "pages_read": [
+    40,
+    134,
+    38,
+    57,
+    152,
+    135,
+    37,
+    76
+   ],
+   "seconds": 4.5
+  },
+  {
+   "id": "N5",
+   "type": "not in document",
+   "question": "How many teachers must a college hire to run this programme?",
+   "expected_answer": "Not in the document",
+   "answer_page": "",
+   "answer": "Not in the document.",
+   "cited_pages": [],
+   "invalid_citations": [],
+   "pages_read": [
+    149,
+    98,
+    148,
+    72,
+    152,
+    104
+   ],
+   "seconds": 4.1
+  }
+ ]
+}

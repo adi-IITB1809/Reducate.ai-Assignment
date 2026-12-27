@@ -1,0 +1,26 @@
+id,type,question,expected_answer,answer_page
+E1,easy,What is the total number of credits proposed for the four-year programme?,163,15
+E2,easy,How many credits is the Machine Learning course PC208?,3,95
+E3,easy,What is the course code of Theory of Computation?,PC205,83
+E4,easy,How long is the mandatory induction program?,Three weeks,20
+E5,easy,What minimum percentage must a student score to pass a theory course?,At least 40% in both the internal assessment and the end semester exam,21
+E6,easy,In which semester is Operating Systems taught?,Semester VI,114
+E7,easy,What grade is given for marks between 81 and 90?,AB/A,21
+E8,easy,How many credits is one hour of practical per week worth?,0.5,15
+E9,easy,Which two operating systems are the case studies in the Operating Systems course?,UNIX and NT,115
+E10,easy,Which languages or tools are used in Statistical analysis and computing?,"R, Python and MATLAB",93
+H1,hard,"In the course code PC305, what does the first digit 3 tell you?",It is offered in the third year,16
+H2,hard,How many weekly hours does Applied AI have and how are they split between lectures and practicals?,6 hours: 3 lecture and 3 practical,26
+H3,hard,Which semester has the highest total number of credits and how many?,"Semester III, 27.5 credits",25
+H4,hard,How does the weight of internal assessment differ between theory and practical courses?,"Theory 40% internal, practical 60% internal",21
+H5,hard,"What is the combined number of credits of Introduction to Artificial Intelligence, Machine Learning and Statistical Analysis and Computing?",10 (3 + 3 + 4),18
+H6,hard,Does the document give the same number of credits for Project II everywhere?,No: 7 credits in the semester table (page 27) and 7.5 in the course description (page 125),125
+H7,hard,Which hashing algorithms does the Data and Internet Security course cover?,"MD5, SHA1, SHA2 and SHA3",113
+H8,hard,Which tool do students use in the lab to build CPU scheduling?,"An OS emulator such as NachOS",115
+H9,hard,Which two core courses in Semester V are worth 4.5 credits each?,PC303 Introduction to IoT and Embedded Computing and PC305 Applied AI,26
+H10,hard,A student wants to work with text and human language. Which professional elective suits them and in which semester could they take it?,"Natural Language Processing, as Professional Elective III (Semester VII) or V (Semester VIII)",121
+N1,not in document,What is the annual tuition fee for this programme?,Not in the document,
+N2,not in document,What is the average placement salary of graduates of this programme?,Not in the document,
+N3,not in document,How many credits is the Blockchain Technology course?,Not in the document (there is no such course),
+N4,not in document,What JEE Main rank is needed for admission?,Not in the document,
+N5,not in document,How many teachers must a college hire to run this programme?,Not in the document,
